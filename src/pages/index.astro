@@ -176,35 +176,23 @@ const showVoice = testimonials.some((t) => !t.quote.startsWith('['));
       />
       <!-- Clay風の柔らかい円形ぼかし装飾（背景演出、可読性を妨げない極薄opacity） -->
       <div class="pointer-events-none select-none absolute -left-24 bottom-0 w-80 h-80 rounded-full bg-brand-300/20 blur-3xl" aria-hidden="true"></div>
-      <div class="relative z-10 max-w-6xl mx-auto grid lg:grid-cols-[1.1fr_0.9fr] gap-12 lg:gap-16 items-center">
-        <div class="text-center lg:text-left">
-          <span class="inline-block bg-accent-50 text-[#8F4F16] font-bold tracking-wide text-sm sm:text-base mb-5 px-4 py-1.5 rounded-full">
-            岬町・阪南市・泉南市エリア対応
-          </span>
-          <!-- 改行は、言葉のまとまりの途中で起きないようにする（「ステーショ／ン」のように切れない） -->
-          <h1 class="font-black text-[1.6rem] min-[400px]:text-3xl sm:text-4xl lg:text-[2.6rem] xl:text-5xl text-gray-900 leading-relaxed sm:leading-snug mb-6">
-            <span class="inline-block">うる訪問看護ステーション</span><span class="inline-block">｜ルルソア相談室</span>
-          </h1>
-          <p class="phrase text-gray-700 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 mb-8 leading-relaxed font-medium">
-            <Fragment set:html={ph('岬町・阪南市・泉南市エリアで、|ご自宅での介護を|頑張っているあなたへ。')} /><br class="hidden sm:block" />
-            <Fragment set:html={ph('訪問看護や|ケアプランのこと、|まずは気軽に|お話ししてみませんか？')} />
-          </p>
-          <div class="flex justify-center lg:justify-start">
-            <Button href="#contact">お問い合わせ</Button>
-          </div>
+      <div class="relative z-10 max-w-3xl mx-auto text-center">
+        <span class="inline-block bg-accent-50 text-[#8F4F16] font-bold tracking-wide text-sm sm:text-base mb-5 px-4 py-1.5 rounded-full">
+          岬町・阪南市・泉南市エリア対応
+        </span>
+        <!-- 改行は、言葉のまとまりの途中で起きないようにする（「ステーショ／ン」のように切れない） -->
+        <h1 class="font-black text-[1.6rem] min-[400px]:text-3xl sm:text-4xl lg:text-[2.6rem] xl:text-5xl text-gray-900 leading-relaxed sm:leading-snug mb-6">
+          <span class="inline-block">うる訪問看護ステーション</span><span class="inline-block">｜ルルソア相談室</span>
+        </h1>
+        <p class="phrase text-gray-700 text-base sm:text-lg max-w-2xl mx-auto mb-8 leading-relaxed font-medium">
+          <Fragment set:html={ph('岬町・阪南市・泉南市エリアで、|ご自宅での介護を|頑張っているあなたへ。')} /><br class="hidden sm:block" />
+          <Fragment set:html={ph('訪問看護や|ケアプランのこと、|まずは気軽に|お話ししてみませんか？')} />
+        </p>
+        <div class="flex justify-center">
+          <Button href="#contact">お問い合わせ</Button>
         </div>
 
-        <!-- メインビジュアル：訪問看護ステーションの看板（うるのInstagramより。差し替えるときは public/images に置いて src を変える） -->
-        <div class="relative mx-auto max-w-md lg:max-w-none">
-          <div class="absolute -inset-4 bg-gradient-to-br from-brand-200/40 to-accent-100/40 rounded-[2rem] blur-2xl" aria-hidden="true"></div>
-          <img
-            src="/images/houmon-kango-kanban.jpg"
-            alt="うる訪問看護ステーションの看板（TEL 072-447-9247）"
-            width="1079"
-            height="1080"
-            class="relative w-full aspect-[4/3] object-cover object-[center_58%] rounded-lg shadow-soft"
-          />
-        </div>
+        <!-- メインビジュアル：画像なし（準備中）。差し替えるときはここに img を追加し、public/images に置いた写真を参照する -->
       </div>
     </section>
 
